@@ -1,0 +1,1725 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday Caiden! 🐾🎂</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@500;600;700;800&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --bg-cream: #FFF9F5;
+      --pink-blush: #FFD6E0;
+      --peach-warm: #FFE5D9;
+      --coral-accent: #FF758F;
+      --text-cocoa: #4A373B;
+    }
+
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    body {
+      font-family: 'Nunito', sans-serif;
+      background: linear-gradient(145deg, #FFF9F5 0%, #FFE5D9 48%, #FFD6E0 100%);
+      color: var(--text-cocoa);
+      min-height: 100vh;
+      overflow-x: hidden;
+      margin: 0;
+    }
+
+    h1, h2, h3, .font-fredoka {
+      font-family: 'Fredoka', sans-serif;
+    }
+
+    /* Soft pastel paw & polka backdrop */
+    .bg-paw-pattern {
+      background-image:
+        radial-gradient(rgba(255, 117, 143, 0.14) 2.2px, transparent 2.2px),
+        radial-gradient(rgba(255, 179, 198, 0.18) 2px, transparent 2px);
+      background-size: 42px 42px;
+      background-position: 0 0, 21px 21px;
+    }
+
+    /* Cat & Celebration Keyframe Animations */
+    @keyframes floatSlow {
+      0%, 100% { transform: translateY(0px) rotate(0deg); }
+      50% { transform: translateY(-9px) rotate(1.8deg); }
+    }
+
+    @keyframes catBounce {
+      0%, 100% { transform: translateY(0) scale(1, 1); }
+      35% { transform: translateY(-13px) scale(0.97, 1.04); }
+      65% { transform: translateY(0) scale(1.03, 0.97); }
+    }
+
+    @keyframes kittyWiggle {
+      0%, 100% { transform: rotate(-3deg); }
+      50% { transform: rotate(3deg); }
+    }
+
+    @keyframes earTwitchLeft {
+      0%, 88%, 100% { transform: rotate(0deg); }
+      92% { transform: rotate(-9deg); }
+      96% { transform: rotate(3deg); }
+    }
+
+    @keyframes earTwitchRight {
+      0%, 82%, 100% { transform: rotate(0deg); }
+      86% { transform: rotate(9deg); }
+      90% { transform: rotate(-3deg); }
+    }
+
+    @keyframes catBlink {
+      0%, 46%, 50%, 94%, 98%, 100% { transform: scaleY(1); }
+      48%, 96% { transform: scaleY(0.1); }
+    }
+
+    @keyframes flameFlicker {
+      0%, 100% { transform: translateX(-50%) scale(1, 1) rotate(-2deg); opacity: 0.96; }
+      25% { transform: translateX(-50%) scale(0.92, 1.08) rotate(2deg); opacity: 1; }
+      50% { transform: translateX(-50%) scale(1.06, 0.94) rotate(-1deg); opacity: 0.92; }
+      75% { transform: translateX(-50%) scale(0.96, 1.04) rotate(3deg); opacity: 1; }
+    }
+
+    @keyframes smokeRise {
+      0% { opacity: 0.85; transform: translate(-50%, 0) scale(0.6); }
+      50% { opacity: 0.5; transform: translate(-38%, -28px) scale(1.25); }
+      100% { opacity: 0; transform: translate(-62%, -62px) scale(1.9); }
+    }
+
+    @keyframes heartFloatUp {
+      0% { transform: translateY(0) scale(0.65) rotate(0deg); opacity: 1; }
+      100% { transform: translateY(-125px) scale(1.35) rotate(16deg); opacity: 0; }
+    }
+
+    @keyframes popIn {
+      0% { opacity: 0; transform: scale(0.92) translateY(14px); }
+      100% { opacity: 1; transform: scale(1) translateY(0); }
+    }
+
+    @keyframes pulseGlow {
+      0%, 100% { box-shadow: 0 0 0 0 rgba(255, 117, 143, 0.45); }
+      50% { box-shadow: 0 0 0 14px rgba(255, 117, 143, 0); }
+    }
+
+    .animate-float { animation: floatSlow 3.6s ease-in-out infinite; }
+    .animate-cat-bounce { animation: catBounce 1.15s ease-in-out infinite; }
+    .animate-wiggle { animation: kittyWiggle 2.2s ease-in-out infinite; }
+    .animate-pop-in { animation: popIn 0.5s cubic-bezier(0.22, 1, 0.36, 1) forwards; }
+    .animate-pulse-glow { animation: pulseGlow 2s infinite; }
+
+    .ear-left {
+      transform-origin: 50px 58px;
+      transform-box: fill-box;
+      animation: earTwitchLeft 4.2s infinite ease-in-out;
+    }
+    .ear-right {
+      transform-origin: 90px 58px;
+      transform-box: fill-box;
+      animation: earTwitchRight 5.1s infinite ease-in-out;
+    }
+    .cat-eye {
+      transform-origin: center;
+      transform-box: fill-box;
+      animation: catBlink 4.8s infinite ease-in-out;
+    }
+
+    .candle-flame {
+      animation: flameFlicker 0.45s infinite alternate ease-in-out;
+      transform-origin: bottom center;
+    }
+
+    .smoke-puff {
+      animation: smokeRise 2s ease-out forwards;
+    }
+
+    .floating-heart-particle {
+      position: fixed;
+      pointer-events: none;
+      z-index: 9999;
+      animation: heartFloatUp 1.35s ease-out forwards;
+      user-select: none;
+    }
+
+    /* Cozy lined stationery paper styling */
+    .lined-paper {
+      background-color: #FFFDFB;
+      background-image: linear-gradient(to bottom, transparent 31px, rgba(255, 117, 143, 0.22) 32px);
+      background-size: 100% 32px;
+      line-height: 32px;
+    }
+
+    /* Custom scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+      height: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #FFF2F5;
+      border-radius: 999px;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #FFB3C6;
+      border-radius: 999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #FF758F;
+    }
+
+    .kawaii-card {
+      background: rgba(255, 253, 251, 0.92);
+      backdrop-filter: blur(12px);
+      border: 3px solid #FFD6E0;
+      box-shadow: 0 16px 38px rgba(255, 117, 143, 0.16);
+    }
+
+    .kawaii-btn {
+      transition: transform 0.2s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.2s ease, background-color 0.2s ease;
+    }
+    .kawaii-btn:hover {
+      transform: translateY(-2px) scale(1.02);
+    }
+    .kawaii-btn:active {
+      transform: translateY(1px) scale(0.97);
+    }
+  </style>
+</head>
+
+<body class="bg-paw-pattern min-h-screen flex flex-col">
+  <!-- Confetti Canvas Overlay -->
+  <canvas id="confettiCanvas" class="fixed inset-0 pointer-events-none z-40"></canvas>
+
+  <!-- Minimal Sound Toggle Header (Zero Spoilers) -->
+  <header class="w-full max-w-4xl mx-auto px-4 pt-4 pb-1 flex items-center justify-end relative z-20">
+    <button
+      id="soundToggleBtn"
+      type="button"
+      onclick="toggleSound()"
+      class="kawaii-btn px-4 py-2 rounded-full bg-white/90 border-2 border-[#FFD6E0] text-xs sm:text-sm font-extrabold text-[#4A373B] shadow-sm flex items-center gap-1.5"
+      aria-label="Toggle sound effects"
+    >
+      <span id="soundIcon">🔊</span>
+      <span id="soundLabel">Meow SFX</span>
+    </button>
+  </header>
+
+  <!-- Main Surprise Container -->
+  <main class="flex-1 w-full max-w-4xl mx-auto px-4 py-4 sm:py-6 relative z-10">
+
+    <!-- ========================================================= -->
+    <!-- STAGE 1: BIRTHDAY CAKE & CANDLE                           -->
+    <!-- ========================================================= -->
+    <section id="stage-1" class="stage-section animate-pop-in">
+      <div class="kawaii-card rounded-3xl p-6 sm:p-10 text-center max-w-2xl mx-auto relative overflow-hidden">
+        <span class="inline-block px-4 py-1 rounded-full bg-[#FFD6E0]/75 text-[#FF758F] font-extrabold text-xs sm:text-sm mb-2">
+          🐾 Happy Birthday Caiden 🐾
+        </span>
+        <h1 class="text-3xl sm:text-5xl font-bold text-[#FF758F] leading-tight">
+          Make a Wish, Caiden! 🎂
+        </h1>
+        <p id="candleInstruction" class="text-sm sm:text-base font-bold text-[#4A373B]/80 mt-2 max-w-md mx-auto">
+          Blow into your mic, or tap &amp; hold the candle / blow button to put out the flame!
+        </p>
+
+        <!-- Party Cats + Two-Tier Birthday Cake Scene -->
+        <div class="relative flex flex-col items-center justify-center my-5 select-none">
+          <div class="flex flex-col sm:flex-row items-center sm:items-end justify-center gap-4 sm:gap-6 w-full max-w-2xl">
+
+            <!-- Left Cheering Party Cat -->
+            <div onclick="petCat(event, 'Happy birthday Caiden! Meow~ 🎂')" class="order-2 sm:order-1 cursor-pointer group flex flex-col items-center animate-float" title="Tap me!">
+              <svg class="w-24 h-28 sm:w-32 sm:h-36 drop-shadow-md transition-transform group-hover:scale-110" viewBox="0 0 140 160">
+                <!-- Party Hat -->
+                <polygon points="70,8 48,46 92,46" fill="#ff7aa8" stroke="#4a3542" stroke-width="3" stroke-linejoin="round"/>
+                <circle cx="70" cy="8" r="6" fill="#ffe066" stroke="#4a3542" stroke-width="2.5"/>
+                <line x1="56" y1="32" x2="84" y2="32" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+                <!-- Twitching Cat Ears -->
+                <g class="ear-left">
+                  <polygon points="36,64 44,36 62,54" fill="#fff5eb" stroke="#4a3542" stroke-width="3.5" stroke-linejoin="round"/>
+                  <polygon points="42,59 47,43 57,54" fill="#ffb3cd"/>
+                </g>
+                <g class="ear-right">
+                  <polygon points="104,64 96,36 78,54" fill="#fff5eb" stroke="#4a3542" stroke-width="3.5" stroke-linejoin="round"/>
+                  <polygon points="98,59 93,43 83,54" fill="#ffb3cd"/>
+                </g>
+                <!-- Head & Body -->
+                <ellipse cx="70" cy="82" rx="38" ry="32" fill="#fff5eb" stroke="#4a3542" stroke-width="3.5"/>
+                <path d="M40,112 C34,145 106,145 100,112 Z" fill="#fff5eb" stroke="#4a3542" stroke-width="3.5"/>
+                <!-- Cheering Paws -->
+                <ellipse cx="32" cy="96" rx="10" ry="14" transform="rotate(-25 32 96)" fill="#fff5eb" stroke="#4a3542" stroke-width="3.5"/>
+                <ellipse cx="108" cy="96" rx="10" ry="14" transform="rotate(25 108 96)" fill="#fff5eb" stroke="#4a3542" stroke-width="3.5"/>
+                <!-- Happy Eyes & Blushing Cheeks -->
+                <path d="M51,78 Q57,70 63,78" fill="none" stroke="#4a3542" stroke-width="3.5" stroke-linecap="round"/>
+                <path d="M77,78 Q83,70 89,78" fill="none" stroke="#4a3542" stroke-width="3.5" stroke-linecap="round"/>
+                <ellipse cx="47" cy="86" rx="6" ry="4" fill="#ff9ebb" opacity="0.75"/>
+                <ellipse cx="93" cy="86" rx="6" ry="4" fill="#ff9ebb" opacity="0.75"/>
+                <!-- Nose & Mouth -->
+                <polygon points="67,84 73,84 70,88" fill="#ff7aa8"/>
+                <path d="M63,91 Q70,99 77,91" fill="#ff8fab" stroke="#4a3542" stroke-width="2.5" stroke-linecap="round"/>
+              </svg>
+              <span class="text-xs font-bold text-pink-500 bg-pink-50 px-2.5 py-0.5 rounded-full border border-pink-200">Meow! 🐾</span>
+            </div>
+
+            <!-- Center Two-Tier Birthday Cake & Interactive Glowing Candle -->
+            <div class="order-1 sm:order-2 flex flex-col items-center justify-end relative mx-auto">
+              <!-- Interactive Candle on Top of Cake -->
+              <div
+                id="candleContainer"
+                onmousedown="startManualBlow(event)"
+                onmouseup="stopManualBlow()"
+                onmouseleave="stopManualBlow()"
+                ontouchstart="startManualBlow(event)"
+                ontouchend="stopManualBlow()"
+                class="relative cursor-pointer pt-14 px-8 -mb-4 z-20 flex flex-col items-center group touch-none"
+                title="Tap & hold or blow into mic!"
+              >
+                <!-- Bright Flickering Flame -->
+                <div id="candleFlame" class="candle-flame absolute top-1 left-1/2 w-9 h-12 pointer-events-none">
+                  <svg viewBox="0 0 40 56" class="w-full h-full overflow-visible">
+                    <defs>
+                      <radialGradient id="flameGlow" cx="50%" cy="62%" r="52%">
+                        <stop offset="0%" stop-color="#ffffff"/>
+                        <stop offset="45%" stop-color="#ffe066"/>
+                        <stop offset="85%" stop-color="#ff922b"/>
+                        <stop offset="100%" stop-color="#ff6b6b"/>
+                      </radialGradient>
+                    </defs>
+                    <circle cx="20" cy="32" r="24" fill="#ffd43b" opacity="0.38"/>
+                    <path d="M20,3 C31,19 36,35 20,50 C4,35 9,19 20,3 Z" fill="url(#flameGlow)" stroke="#f59f00" stroke-width="1.2"/>
+                    <path d="M20,20 C26,29 27,39 20,47 C13,39 14,29 20,20 Z" fill="#ffffff" opacity="0.92"/>
+                  </svg>
+                </div>
+
+                <!-- Smoke Puffs (shown when blown out) -->
+                <div id="smokeContainer" class="hidden absolute top-5 left-1/2 pointer-events-none">
+                  <div class="smoke-puff w-6 h-6 rounded-full bg-gray-300/85 blur-[2px]"></div>
+                  <div class="smoke-puff w-7 h-7 rounded-full bg-gray-200/85 blur-[3px]" style="animation-delay: 0.35s;"></div>
+                </div>
+
+                <!-- Candle Wick -->
+                <div class="w-1.5 h-3.5 bg-stone-800 rounded-full"></div>
+
+                <!-- Striped Birthday Candle Body -->
+                <div class="w-6 h-16 rounded-t-lg bg-gradient-to-b from-rose-300 via-pink-100 to-rose-300 border-[2.5px] border-stone-700 shadow-md relative overflow-hidden">
+                  <div class="w-10 h-2.5 bg-pink-500 -ml-2 mt-1.5 -rotate-12"></div>
+                  <div class="w-10 h-2.5 bg-purple-400 -ml-2 mt-2 -rotate-12"></div>
+                  <div class="w-10 h-2.5 bg-pink-500 -ml-2 mt-2 -rotate-12"></div>
+                </div>
+              </div>
+
+              <!-- Two-Tier Strawberry & Vanilla Birthday Cake SVG -->
+              <svg class="w-64 h-52 sm:w-80 sm:h-64 drop-shadow-xl overflow-visible" viewBox="0 0 320 245" aria-label="Two-tier birthday cake">
+                <!-- Pedestal Cake Stand Base -->
+                <path d="M122,226 L198,226 L186,204 L134,204 Z" fill="#e5dbff" stroke="#4a3542" stroke-width="3.5" stroke-linejoin="round"/>
+                <ellipse cx="160" cy="230" rx="64" ry="9" fill="#d0bfff" stroke="#4a3542" stroke-width="3.5"/>
+                <!-- Cake Platter Rim -->
+                <ellipse cx="160" cy="202" rx="142" ry="16" fill="#f3f0ff" stroke="#4a3542" stroke-width="3.5"/>
+                <ellipse cx="160" cy="199" rx="134" ry="11" fill="#ffffff" opacity="0.75"/>
+
+                <!-- Bottom Cake Tier -->
+                <rect x="46" y="122" width="228" height="76" rx="20" fill="#ff9ebb" stroke="#4a3542" stroke-width="3.5"/>
+                <path d="M48,162 Q76,169 104,162 Q132,169 160,162 Q188,169 216,162 Q244,169 272,162" fill="none" stroke="#fff0f6" stroke-width="5" stroke-linecap="round"/>
+
+                <!-- Bottom Tier Vanilla Drip Frosting -->
+                <path d="M46,136 Q61,158 76,136 Q91,164 106,136 Q121,155 136,136 Q151,163 166,136 Q181,156 196,136 Q211,164 226,136 Q241,156 256,136 Q266,148 274,136 L274,128 Q274,122 256,122 L64,122 Q46,122 46,128 Z" fill="#fffdf9" stroke="#4a3542" stroke-width="3.2" stroke-linejoin="round"/>
+
+                <!-- Piped Whipped Cream Scallops Around Bottom Rim -->
+                <g fill="#fffdf9" stroke="#4a3542" stroke-width="2.5">
+                  <circle cx="62" cy="195" r="9"/>
+                  <circle cx="82" cy="197" r="9"/>
+                  <circle cx="102" cy="198" r="9"/>
+                  <circle cx="122" cy="199" r="9"/>
+                  <circle cx="142" cy="199" r="9"/>
+                  <circle cx="160" cy="199" r="9"/>
+                  <circle cx="178" cy="199" r="9"/>
+                  <circle cx="198" cy="199" r="9"/>
+                  <circle cx="218" cy="198" r="9"/>
+                  <circle cx="238" cy="197" r="9"/>
+                  <circle cx="258" cy="195" r="9"/>
+                </g>
+
+                <!-- Top Cake Tier -->
+                <rect x="82" y="58" width="156" height="66" rx="18" fill="#ffc2d6" stroke="#4a3542" stroke-width="3.5"/>
+                <path d="M84,94 Q109,100 134,94 Q160,100 186,94 Q211,100 236,94" fill="none" stroke="#fff5f8" stroke-width="4.5" stroke-linecap="round"/>
+
+                <!-- Top Tier Glossy Vanilla Icing & Drips -->
+                <path d="M82,74 Q96,95 110,74 Q124,99 138,74 Q152,93 166,74 Q180,98 194,74 Q208,94 222,74 Q231,85 238,74 L238,66 Q238,58 220,58 L100,58 Q82,58 82,66 Z" fill="#ffffff" stroke="#4a3542" stroke-width="3.2" stroke-linejoin="round"/>
+
+                <!-- Strawberries on Top Tier -->
+                <g transform="translate(96, 46)">
+                  <path d="M12,4 C20,4 24,12 18,21 C14,26 10,26 6,21 C0,12 4,4 12,4 Z" fill="#ff4d6d" stroke="#4a3542" stroke-width="2.5"/>
+                  <path d="M6,6 Q12,10 18,6 L12,2 Z" fill="#51cf66" stroke="#4a3542" stroke-width="1.8"/>
+                  <circle cx="10" cy="13" r="1" fill="#fff3bf"/>
+                  <circle cx="15" cy="15" r="1" fill="#fff3bf"/>
+                </g>
+                <g transform="translate(200, 46)">
+                  <path d="M12,4 C20,4 24,12 18,21 C14,26 10,26 6,21 C0,12 4,4 12,4 Z" fill="#ff4d6d" stroke="#4a3542" stroke-width="2.5"/>
+                  <path d="M6,6 Q12,10 18,6 L12,2 Z" fill="#51cf66" stroke="#4a3542" stroke-width="1.8"/>
+                  <circle cx="10" cy="13" r="1" fill="#fff3bf"/>
+                  <circle cx="15" cy="15" r="1" fill="#fff3bf"/>
+                </g>
+
+                <!-- Cute Kitty Medallion on Bottom Tier -->
+                <circle cx="160" cy="171" r="17" fill="#ffffff" stroke="#4a3542" stroke-width="2.5"/>
+                <polygon points="146,160 149,149 156,156" fill="#ffffff" stroke="#4a3542" stroke-width="2.5" stroke-linejoin="round"/>
+                <polygon points="174,160 171,149 164,156" fill="#ffffff" stroke="#4a3542" stroke-width="2.5" stroke-linejoin="round"/>
+                <circle cx="154.5" cy="170" r="2.2" fill="#4a3542"/>
+                <circle cx="165.5" cy="170" r="2.2" fill="#4a3542"/>
+                <ellipse cx="150" cy="174" rx="2.8" ry="1.8" fill="#ff9ebb"/>
+                <ellipse cx="170" cy="174" rx="2.8" ry="1.8" fill="#ff9ebb"/>
+                <path d="M157,175 Q160,178.5 163,175" fill="none" stroke="#ff5c93" stroke-width="2" stroke-linecap="round"/>
+
+                <!-- Rainbow Confetti Sprinkles -->
+                <rect x="104" y="65" width="8" height="3.5" rx="1.7" transform="rotate(-20 104 65)" fill="#ff6b6b"/>
+                <rect x="132" y="64" width="8" height="3.5" rx="1.7" transform="rotate(25 132 64)" fill="#ffd43b"/>
+                <rect x="184" y="64" width="8" height="3.5" rx="1.7" transform="rotate(-15 184 64)" fill="#74c0fc"/>
+                <rect x="208" y="66" width="8" height="3.5" rx="1.7" transform="rotate(30 208 66)" fill="#b197fc"/>
+                <rect x="112" y="106" width="8" height="3.5" rx="1.7" transform="rotate(18 112 106)" fill="#ffd43b"/>
+                <rect x="156" y="108" width="8" height="3.5" rx="1.7" transform="rotate(-12 156 108)" fill="#63e6be"/>
+                <rect x="202" y="106" width="8" height="3.5" rx="1.7" transform="rotate(22 202 106)" fill="#ff8787"/>
+                <rect x="76" y="172" width="9" height="4" rx="2" transform="rotate(-25 76 172)" fill="#ffe066"/>
+                <rect x="114" y="176" width="9" height="4" rx="2" transform="rotate(15 114 176)" fill="#a5d8ff"/>
+                <rect x="204" y="176" width="9" height="4" rx="2" transform="rotate(-18 204 176)" fill="#d0bfff"/>
+                <rect x="240" y="172" width="9" height="4" rx="2" transform="rotate(24 240 172)" fill="#ffe066"/>
+              </svg>
+            </div>
+
+            <!-- Right Cheering Calico Party Cat -->
+            <div onclick="petCat(event, 'Make a big wish Caiden! 🐾')" class="order-3 cursor-pointer group flex flex-col items-center animate-float" style="animation-delay: 0.7s;" title="Tap me!">
+              <svg class="w-24 h-28 sm:w-32 sm:h-36 drop-shadow-md transition-transform group-hover:scale-110" viewBox="0 0 140 160">
+                <!-- Party Hat -->
+                <polygon points="70,8 48,46 92,46" fill="#b197fc" stroke="#4a3542" stroke-width="3" stroke-linejoin="round"/>
+                <circle cx="70" cy="8" r="6" fill="#ff9ebb" stroke="#4a3542" stroke-width="2.5"/>
+                <line x1="56" y1="32" x2="84" y2="32" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+                <!-- Twitching Cat Ears -->
+                <g class="ear-left">
+                  <polygon points="36,64 44,36 62,54" fill="#fff" stroke="#4a3542" stroke-width="3.5" stroke-linejoin="round"/>
+                </g>
+                <g class="ear-right">
+                  <polygon points="104,64 96,36 78,54" fill="#ffb870" stroke="#4a3542" stroke-width="3.5" stroke-linejoin="round"/>
+                </g>
+                <!-- Head & Body -->
+                <ellipse cx="70" cy="82" rx="38" ry="32" fill="#fff" stroke="#4a3542" stroke-width="3.5"/>
+                <path d="M74,52 C92,52 106,66 105,80 C93,82 78,72 74,52 Z" fill="#ffb870"/>
+                <path d="M40,112 C34,145 106,145 100,112 Z" fill="#fff" stroke="#4a3542" stroke-width="3.5"/>
+                <!-- Paws -->
+                <ellipse cx="32" cy="96" rx="10" ry="14" transform="rotate(-25 32 96)" fill="#fff" stroke="#4a3542" stroke-width="3.5"/>
+                <ellipse cx="108" cy="96" rx="10" ry="14" transform="rotate(25 108 96)" fill="#fff" stroke="#4a3542" stroke-width="3.5"/>
+                <!-- Blinking Eyes -->
+                <g class="cat-eye">
+                  <circle cx="57" cy="78" r="4" fill="#4a3542"/>
+                  <circle cx="58.5" cy="76.5" r="1.4" fill="#fff"/>
+                </g>
+                <g class="cat-eye">
+                  <circle cx="83" cy="78" r="4" fill="#4a3542"/>
+                  <circle cx="84.5" cy="76.5" r="1.4" fill="#fff"/>
+                </g>
+                <ellipse cx="47" cy="86" rx="6" ry="4" fill="#ff9ebb" opacity="0.75"/>
+                <ellipse cx="93" cy="86" rx="6" ry="4" fill="#ff9ebb" opacity="0.75"/>
+                <!-- Nose & Mouth -->
+                <polygon points="67,84 73,84 70,88" fill="#ff7aa8"/>
+                <path d="M62,91 Q66,96 70,91 Q74,96 78,91" fill="none" stroke="#4a3542" stroke-width="2.5" stroke-linecap="round"/>
+              </svg>
+              <span class="text-xs font-bold text-purple-600 bg-purple-50 px-2.5 py-0.5 rounded-full border border-purple-200">Purr~ ✨</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Visual Breath Gauge -->
+        <div id="blowMeterWrapper" class="max-w-xs mx-auto mb-5">
+          <div class="flex justify-between text-xs font-extrabold text-[#FF758F] mb-1">
+            <span>Blow Power 💨</span>
+            <span id="blowPercentText">0%</span>
+          </div>
+          <div class="w-full h-4 bg-rose-100 rounded-full overflow-hidden border-2 border-[#FFD6E0] p-0.5">
+            <div id="blowProgressBar" class="h-full w-0 bg-gradient-to-r from-[#FF758F] via-[#FFB3C6] to-amber-300 rounded-full transition-all duration-100"></div>
+          </div>
+        </div>
+
+        <!-- Blow & Mic Controls -->
+        <div id="candleControls" class="flex flex-col sm:flex-row items-center justify-center gap-3">
+          <button
+            id="holdBlowBtn"
+            type="button"
+            onmousedown="startManualBlow(event)"
+            onmouseup="stopManualBlow()"
+            onmouseleave="stopManualBlow()"
+            ontouchstart="startManualBlow(event)"
+            ontouchend="stopManualBlow()"
+            class="kawaii-btn animate-pulse-glow px-6 py-3.5 rounded-full bg-gradient-to-r from-[#FF758F] to-[#FF8FA3] text-white font-fredoka font-semibold text-base sm:text-lg shadow-lg flex items-center gap-2 select-none touch-none"
+          >
+            <span>💨</span>
+            <span>Blow the Candle</span>
+          </button>
+
+          <button
+            id="micBlowBtn"
+            type="button"
+            onclick="enableMicBlowing()"
+            class="kawaii-btn px-5 py-3.5 rounded-full bg-[#FFE5D9] hover:bg-[#FFD6E0] text-[#4A373B] font-fredoka font-semibold text-sm sm:text-base border-2 border-[#FFD6E0] flex items-center gap-2"
+          >
+            <span>🎙️</span>
+            <span id="micBtnLabel">Use Mic to Blow</span>
+          </button>
+        </div>
+
+        <p id="micStatusMsg" class="text-xs text-[#4A373B]/75 font-bold mt-2 min-h-[18px]"></p>
+
+        <!-- Post-Blow Celebration & Next Stage CTA -->
+        <div id="candleSuccessArea" class="hidden mt-6 animate-pop-in">
+          <div class="bg-gradient-to-r from-[#FFD6E0]/70 via-[#FFF9F5] to-[#FFE5D9]/80 border-2 border-[#FF758F]/40 rounded-2xl p-4 max-w-md mx-auto mb-5">
+            <p class="font-fredoka text-xl sm:text-2xl text-[#FF758F] font-bold">
+              Yay!! Wish made! 🌟🐱🎉
+            </p>
+            <p class="text-sm text-[#4A373B]/85 font-bold mt-1">
+              All the kitties are cheering for you, Caiden!
+            </p>
+          </div>
+
+          <button type="button" onclick="goToStage(2)" class="kawaii-btn px-8 py-4 rounded-full bg-gradient-to-r from-[#FF758F] to-[#FF5D8F] text-white font-fredoka font-bold text-lg shadow-xl flex items-center gap-2 mx-auto">
+            <span>Tap to Continue</span>
+            <span>✨</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- STAGE 2: TEASER DIALOGUE (ZERO SPOILERS)                  -->
+    <!-- ========================================================= -->
+    <section id="stage-2" class="stage-section hidden animate-pop-in">
+      <div class="kawaii-card rounded-3xl p-6 sm:p-10 text-center max-w-2xl mx-auto relative overflow-hidden">
+
+        <!-- Animated Cat Reactions -->
+        <div id="dialogueCatWrapper" onclick="petCat(event, 'Purrrr~ ❤️')" class="cursor-pointer my-4 flex justify-center">
+          <!-- Line 1 Cat -->
+          <div id="dialogueCat-1" class="animate-cat-bounce">
+            <svg class="w-36 h-36 sm:w-44 sm:h-44 drop-shadow-md overflow-visible" viewBox="0 0 160 160">
+              <path d="M126,34 C126,26 138,26 138,34 C138,26 150,26 150,34 C150,45 138,53 138,53 C138,53 126,45 126,34 Z" fill="#FF758F"/>
+              <g class="ear-left">
+                <polygon points="40,66 48,32 68,54" fill="#FFF5EB" stroke="#4A373B" stroke-width="3.5" stroke-linejoin="round"/>
+                <polygon points="46,60 51,41 63,54" fill="#FFB3C6"/>
+              </g>
+              <g class="ear-right">
+                <polygon points="120,66 112,32 92,54" fill="#FFF5EB" stroke="#4A373B" stroke-width="3.5" stroke-linejoin="round"/>
+                <polygon points="114,60 109,41 97,54" fill="#FFB3C6"/>
+              </g>
+              <ellipse cx="80" cy="86" rx="44" ry="36" fill="#FFF5EB" stroke="#4A373B" stroke-width="3.5"/>
+              <ellipse cx="132" cy="96" rx="12" ry="17" transform="rotate(28 132 96)" fill="#FFF5EB" stroke="#4A373B" stroke-width="3.5"/>
+              <g class="cat-eye">
+                <circle cx="64" cy="82" r="5.5" fill="#4A373B"/>
+                <circle cx="66" cy="80" r="2" fill="#FFF"/>
+              </g>
+              <g class="cat-eye">
+                <circle cx="96" cy="82" r="5.5" fill="#4A373B"/>
+                <circle cx="98" cy="80" r="2" fill="#FFF"/>
+              </g>
+              <ellipse cx="52" cy="92" rx="7" ry="4.5" fill="#FF9EBB" opacity="0.8"/>
+              <ellipse cx="108" cy="92" rx="7" ry="4.5" fill="#FF9EBB" opacity="0.8"/>
+              <polygon points="77,89 83,89 80,93" fill="#FF758F"/>
+              <path d="M72,96 Q76,102 80,96 Q84,102 88,96" fill="none" stroke="#4A373B" stroke-width="2.8" stroke-linecap="round"/>
+            </svg>
+          </div>
+
+          <!-- Line 2 Cat -->
+          <div id="dialogueCat-2" class="hidden animate-wiggle">
+            <svg class="w-36 h-36 sm:w-44 sm:h-44 drop-shadow-md overflow-visible" viewBox="0 0 160 160">
+              <g class="ear-left">
+                <polygon points="40,66 48,32 68,54" fill="#FFE8F0" stroke="#4A373B" stroke-width="3.5" stroke-linejoin="round"/>
+              </g>
+              <g class="ear-right">
+                <polygon points="120,66 112,32 92,54" fill="#FFE8F0" stroke="#4A373B" stroke-width="3.5" stroke-linejoin="round"/>
+              </g>
+              <ellipse cx="80" cy="86" rx="44" ry="36" fill="#FFE8F0" stroke="#4A373B" stroke-width="3.5"/>
+              <ellipse cx="56" cy="106" rx="13" ry="11" fill="#FFF" stroke="#4A373B" stroke-width="3"/>
+              <ellipse cx="104" cy="106" rx="13" ry="11" fill="#FFF" stroke="#4A373B" stroke-width="3"/>
+              <path d="M57,82 Q64,74 71,82" fill="none" stroke="#4A373B" stroke-width="3.5" stroke-linecap="round"/>
+              <path d="M89,82 Q96,74 103,82" fill="none" stroke="#4A373B" stroke-width="3.5" stroke-linecap="round"/>
+              <ellipse cx="52" cy="91" rx="9" ry="5.5" fill="#FF758F" opacity="0.7"/>
+              <ellipse cx="108" cy="91" rx="9" ry="5.5" fill="#FF758F" opacity="0.7"/>
+              <path d="M74,94 Q77,98 80,94 Q83,98 86,94" fill="none" stroke="#4A373B" stroke-width="2.5" stroke-linecap="round"/>
+            </svg>
+          </div>
+
+          <!-- Line 3 Cat -->
+          <div id="dialogueCat-3" class="hidden animate-cat-bounce">
+            <svg class="w-36 h-36 sm:w-44 sm:h-44 drop-shadow-md overflow-visible" viewBox="0 0 160 160">
+              <text x="18" y="45" font-size="22">✨</text>
+              <text x="124" y="45" font-size="22">💖</text>
+              <g class="ear-left">
+                <polygon points="40,66 48,32 68,54" fill="#FFF9E6" stroke="#4A373B" stroke-width="3.5" stroke-linejoin="round"/>
+              </g>
+              <g class="ear-right">
+                <polygon points="120,66 112,32 92,54" fill="#FFF9E6" stroke="#4A373B" stroke-width="3.5" stroke-linejoin="round"/>
+              </g>
+              <ellipse cx="80" cy="86" rx="44" ry="36" fill="#FFF9E6" stroke="#4A373B" stroke-width="3.5"/>
+              <g class="cat-eye">
+                <circle cx="64" cy="81" r="6.5" fill="#4A373B"/>
+                <circle cx="66" cy="78.5" r="2.5" fill="#FFE066"/>
+              </g>
+              <g class="cat-eye">
+                <circle cx="96" cy="81" r="6.5" fill="#4A373B"/>
+                <circle cx="98" cy="78.5" r="2.5" fill="#FFE066"/>
+              </g>
+              <path d="M70,93 Q80,108 90,93 Z" fill="#FF758F" stroke="#4A373B" stroke-width="2.5"/>
+            </svg>
+          </div>
+        </div>
+
+        <!-- Dialogue Text Bubble -->
+        <div class="bg-[#FFFDFB] border-2 border-[#FFD6E0] rounded-3xl p-6 sm:p-8 shadow-inner my-4 min-h-[150px] flex flex-col items-center justify-center">
+          <div id="dialogueText-1" class="animate-pop-in">
+            <p class="font-fredoka text-3xl sm:text-4xl font-bold text-[#FF758F] flex items-center justify-center gap-2">
+              <span>Hi Caiden</span>
+              <span class="inline-block animate-pulse text-rose-500">❤️</span>
+            </p>
+          </div>
+
+          <div id="dialogueText-2" class="hidden animate-pop-in">
+            <p class="font-fredoka text-2xl sm:text-3xl font-semibold text-[#4A373B] leading-relaxed">
+              I made something for you, I hope you like it hihi...
+            </p>
+          </div>
+
+          <div id="dialogueText-3" class="hidden animate-pop-in">
+            <p class="font-fredoka text-3xl sm:text-4xl font-bold text-[#FF758F]">
+              Ready?
+            </p>
+          </div>
+        </div>
+
+        <!-- Advance Dialogue Button -->
+        <div class="mt-6">
+          <button id="dialogueNextBtn" type="button" onclick="advanceDialogue()" class="kawaii-btn px-8 py-3.5 rounded-full bg-gradient-to-r from-[#FF758F] to-[#FF8FA3] text-white font-fredoka font-bold text-lg shadow-lg">
+            Tap to continue 💌
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- STAGE 3: SCRATCH-OFF PAW NOTE                             -->
+    <!-- ========================================================= -->
+    <section id="stage-3" class="stage-section hidden animate-pop-in">
+      <div class="kawaii-card rounded-3xl p-6 sm:p-10 text-center max-w-2xl mx-auto">
+        <h2 class="text-2xl sm:text-4xl font-bold text-[#FF758F] mb-2">
+          Scratch Here 🐾✨
+        </h2>
+        <p class="text-sm sm:text-base font-bold text-[#4A373B]/80 mb-6">
+          Scratch with your finger or mouse to reveal your sweet kitty note!
+        </p>
+
+        <!-- Scratch Card Box -->
+        <div id="scratchWrapper" class="relative w-full max-w-lg mx-auto rounded-3xl overflow-hidden border-4 border-[#FFB3C6] shadow-xl bg-gradient-to-br from-[#FFF9F5] via-white to-[#FFE5D9] select-none">
+
+          <!-- Hidden Note Underneath -->
+          <div class="p-6 sm:p-8 flex flex-col items-center justify-center min-h-[300px] sm:min-h-[330px]">
+            <div onclick="petCat(event, 'So happy to be with you! 💕')" class="cursor-pointer mb-3 animate-float">
+              <svg class="w-44 h-28 sm:w-52 sm:h-32 drop-shadow-sm" viewBox="0 0 220 130">
+                <path d="M104,18 C104,11 114,11 114,18 C114,11 124,11 124,18 C124,27 114,34 114,34 C114,34 104,27 104,18 Z" fill="#FF758F"/>
+                <path d="M74,28 C74,23 81,23 81,28 C81,23 88,23 88,28 C88,34 81,39 81,39 C81,39 74,34 74,28 Z" fill="#FFB3C6"/>
+                <path d="M136,26 C136,21 143,21 143,26 C143,21 150,21 150,26 C150,32 143,37 143,37 C143,37 136,32 136,26 Z" fill="#FF8FA3"/>
+
+                <!-- Left Cream Kitty -->
+                <polygon points="48,58 54,34 70,50" fill="#FFF5EB" stroke="#4A373B" stroke-width="3" stroke-linejoin="round"/>
+                <polygon points="98,58 92,34 76,50" fill="#FFF5EB" stroke="#4A373B" stroke-width="3" stroke-linejoin="round"/>
+                <ellipse cx="73" cy="76" rx="32" ry="27" fill="#FFF5EB" stroke="#4A373B" stroke-width="3"/>
+                <path d="M46,98 C42,122 104,122 100,98 Z" fill="#FFF5EB" stroke="#4A373B" stroke-width="3"/>
+                <path d="M58,74 Q63,68 68,74" fill="none" stroke="#4A373B" stroke-width="2.8" stroke-linecap="round"/>
+                <path d="M78,74 Q83,68 88,74" fill="none" stroke="#4A373B" stroke-width="2.8" stroke-linecap="round"/>
+                <ellipse cx="55" cy="81" rx="5" ry="3.5" fill="#FF9EBB" opacity="0.85"/>
+                <path d="M69,83 Q73,88 77,83" fill="none" stroke="#4A373B" stroke-width="2.3" stroke-linecap="round"/>
+
+                <!-- Right Soft Peach Kitty -->
+                <polygon points="116,58 122,34 138,50" fill="#FFE5D9" stroke="#4A373B" stroke-width="3" stroke-linejoin="round"/>
+                <polygon points="166,58 160,34 144,50" fill="#FFE5D9" stroke="#4A373B" stroke-width="3" stroke-linejoin="round"/>
+                <ellipse cx="141" cy="76" rx="32" ry="27" fill="#FFE5D9" stroke="#4A373B" stroke-width="3"/>
+                <path d="M114,98 C110,122 172,122 168,98 Z" fill="#FFE5D9" stroke="#4A373B" stroke-width="3"/>
+                <path d="M126,74 Q131,68 136,74" fill="none" stroke="#4A373B" stroke-width="2.8" stroke-linecap="round"/>
+                <path d="M146,74 Q151,68 156,74" fill="none" stroke="#4A373B" stroke-width="2.8" stroke-linecap="round"/>
+                <ellipse cx="159" cy="81" rx="5" ry="3.5" fill="#FF9EBB" opacity="0.85"/>
+                <path d="M137,83 Q141,88 145,83" fill="none" stroke="#4A373B" stroke-width="2.3" stroke-linecap="round"/>
+
+                <!-- Shared Heart -->
+                <path d="M97,94 C97,85 107,85 107,94 C107,85 117,85 117,94 C117,105 107,113 107,113 C107,113 97,105 97,94 Z" fill="#FF758F" stroke="#4A373B" stroke-width="2.5"/>
+              </svg>
+            </div>
+
+            <p class="font-fredoka text-xl sm:text-2xl font-bold text-[#FF758F] leading-relaxed max-w-md">
+              “Happy birthday to my sweet lovely boy, I'm so happy to be with you to this day”
+            </p>
+            <span class="mt-2 text-xs font-extrabold text-[#4A373B]/70">🐾 Tap the cuddling kitties for extra purrs! 🐾</span>
+          </div>
+
+          <!-- Scratch Foil Canvas -->
+          <canvas id="scratchCanvas" class="absolute inset-0 w-full h-full cursor-crosshair touch-none z-10"></canvas>
+        </div>
+
+        <!-- Helper & Next Stage CTA -->
+        <div class="mt-5 flex flex-col items-center gap-3 min-h-[54px]">
+          <div class="flex flex-wrap items-center justify-center gap-3">
+            <button id="revealScratchBtn" type="button" onclick="completeScratchCard()" class="hidden kawaii-btn px-5 py-2.5 rounded-full bg-rose-50 hover:bg-rose-100 text-[#FF758F] font-extrabold text-sm border border-[#FFD6E0]">
+              ✨ Finish Scratching
+            </button>
+
+            <button id="toGift2Btn" type="button" onclick="goToStage(4)" class="hidden kawaii-btn animate-pop-in px-8 py-3.5 rounded-full bg-gradient-to-r from-[#FF758F] to-[#FF5D8F] text-white font-fredoka font-bold text-lg shadow-xl flex items-center gap-2">
+              <span>Open Your Gift</span>
+              <span>🎁</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- STAGE 4: GIFT BOX / KEEPSAKE HUB                          -->
+    <!-- ========================================================= -->
+    <section id="stage-4" class="stage-section hidden space-y-10 animate-pop-in">
+
+      <!-- Keepsake Header -->
+      <div class="text-center">
+        <span class="inline-block px-4 py-1 rounded-full bg-[#FFD6E0]/75 text-[#FF758F] font-extrabold text-xs sm:text-sm mb-2">
+          Made With All My Heart For Caiden 🐾
+        </span>
+        <h1 class="text-3xl sm:text-5xl font-bold text-[#FF758F]">
+          Happy Birthday, My Boy 🐾💖
+        </h1>
+        <p class="text-sm sm:text-base font-bold text-[#4A373B]/80 mt-1">
+          Tap to open your letter, pick love notes from the kitty jar, and open your special envelopes!
+        </p>
+      </div>
+
+      <!-- SECTION A: TAP-TO-OPEN MAJOR BIRTHDAY LETTER -->
+      <div class="kawaii-card rounded-3xl p-6 sm:p-10 relative overflow-hidden">
+        <div class="flex items-center justify-between flex-wrap gap-2 mb-4">
+          <h2 class="text-2xl sm:text-3xl font-bold text-[#FF758F] flex items-center gap-2">
+            <span>💌</span>
+            <span>Here’s My Message</span>
+          </h2>
+          <span class="text-xs font-extrabold px-3 py-1 rounded-full bg-[#FFE5D9] text-[#4A373B]">
+            For My Dearest Caiden
+          </span>
+        </div>
+
+        <!-- Closed Wax-Sealed Envelope -->
+        <div
+          id="majorEnvelopeClosed"
+          onclick="openMajorLetter()"
+          class="kawaii-btn cursor-pointer bg-gradient-to-br from-[#FFF9F5] via-[#FFD6E0]/55 to-[#FFE5D9] border-4 border-[#FFB3C6] rounded-3xl p-8 sm:p-12 text-center relative overflow-hidden shadow-md"
+        >
+          <div class="max-w-md mx-auto flex flex-col items-center">
+            <div class="animate-float mb-2">
+              <svg class="w-24 h-20" viewBox="0 0 120 100">
+                <polygon points="30,45 36,20 50,36" fill="#FFF5EB" stroke="#4A373B" stroke-width="3"/>
+                <polygon points="90,45 84,20 70,36" fill="#FFF5EB" stroke="#4A373B" stroke-width="3"/>
+                <ellipse cx="60" cy="60" rx="34" ry="26" fill="#FFF5EB" stroke="#4A373B" stroke-width="3"/>
+                <g class="cat-eye">
+                  <circle cx="48" cy="57" r="4" fill="#4A373B"/>
+                  <circle cx="72" cy="57" r="4" fill="#4A373B"/>
+                </g>
+                <ellipse cx="40" cy="64" rx="5" ry="3" fill="#FF9EBB"/>
+                <ellipse cx="80" cy="64" rx="5" ry="3" fill="#FF9EBB"/>
+                <path d="M54,66 Q60,72 66,66" fill="none" stroke="#4A373B" stroke-width="2.5" stroke-linecap="round"/>
+              </svg>
+            </div>
+
+            <div class="w-20 h-20 rounded-full bg-gradient-to-br from-[#FF758F] to-[#FF4D6D] text-white flex items-center justify-center text-3xl shadow-lg border-4 border-rose-200 animate-pulse-glow mb-4">
+              🐾
+            </div>
+
+            <p class="font-fredoka text-2xl sm:text-3xl font-bold text-[#FF758F]">
+              Tap to open
+            </p>
+            <p class="text-sm font-bold text-[#4A373B]/75 mt-1">
+              A special birthday letter written just for you
+            </p>
+          </div>
+        </div>
+
+        <!-- Unfolded Stationery Letter -->
+        <div id="majorEnvelopeOpened" class="hidden animate-pop-in relative">
+          <div class="flex justify-between items-end px-4 -mb-2 relative z-10 pointer-events-none">
+            <span class="text-2xl sm:text-3xl">🐱💤</span>
+            <span class="text-2xl sm:text-3xl">🐾💖🐾</span>
+            <span class="text-2xl sm:text-3xl">😻</span>
+          </div>
+
+          <div class="lined-paper rounded-2xl border-2 border-[#FFD6E0] p-6 sm:p-10 shadow-inner text-[#4A373B] relative">
+            <div class="flex justify-between items-center mb-4 border-b border-[#FFD6E0] pb-3">
+              <span class="font-fredoka text-lg font-bold text-[#FF758F]">🎂 Happy Birthday, Caiden</span>
+              <button type="button" onclick="closeMajorLetter()" class="text-xs font-extrabold px-3 py-1 rounded-full bg-[#FFD6E0]/70 text-[#4A373B] hover:bg-[#FFD6E0]">
+                Fold Envelope ✉️
+              </button>
+            </div>
+
+            <div class="space-y-4 text-base sm:text-lg font-bold text-[#4A373B] leading-8">
+              <p class="font-fredoka text-xl sm:text-2xl text-[#FF758F] font-bold">My dearest Caiden,</p>
+              <p>Happy, happy birthday to you!</p>
+              <p>
+                Today is such a special day because the world got to welcome you, and honestly, I’m so grateful I get to know you. I wanted to tell you how much you mean to me. Even though I’m not your girlfriend yet, my love for you keeps growing more and more every single day. It doesn’t stop it just gets bigger each time I talk to you, each time I see you smile, each little moment we share.
+              </p>
+              <p>
+                You matter so much to me. Your happiness, your dreams, your well-being all of it is important to my heart. I care about you deeply, and I’ll always be here to cheer you on, to listen to you, and to wish you nothing but the best in everything you do.
+              </p>
+              <p>
+                I hope this birthday fills your heart with so much joy, laughter, and all the wonderful things you deserve. May all your wishes slowly come true. Thank you for being you. I love you, Caiden.
+              </p>
+              <p class="font-fredoka text-xl text-[#FF758F] font-bold pt-2">
+                With all my heart,
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- SECTION B: UNNUMBERED REASONS I LOVE YOU -->
+      <div class="kawaii-card rounded-3xl p-6 sm:p-10">
+        <div class="text-center max-w-2xl mx-auto mb-6">
+          <span class="inline-block px-4 py-1 rounded-full bg-[#FFE5D9] text-[#4A373B] font-extrabold text-xs sm:text-sm mb-2">
+            Straight From My Heart 🐾
+          </span>
+          <h2 class="text-2xl sm:text-4xl font-bold text-[#FF758F]">
+            Reasons I Love You 💖
+          </h2>
+          <p class="text-sm sm:text-base font-bold text-[#4A373B]/80 mt-1">
+            Tap the kitty jar to pick a random love note or browse every reason below!
+          </p>
+        </div>
+
+        <!-- Random Love Note Jar -->
+        <div class="bg-gradient-to-r from-[#FFD6E0]/60 via-[#FFF9F5] to-[#FFE5D9]/80 border-3 border-[#FFB3C6] rounded-3xl p-6 sm:p-8 text-center max-w-2xl mx-auto mb-8 shadow-md relative">
+          <div class="flex justify-center mb-3">
+            <span id="jarCatEmoji" class="text-4xl sm:text-5xl inline-block animate-bounce">🐱</span>
+          </div>
+
+          <div id="spotlightReasonBox" class="min-h-[84px] flex items-center justify-center px-2">
+            <p id="spotlightReasonText" class="font-fredoka text-xl sm:text-2xl font-semibold text-[#FF758F] leading-snug">
+              “I love your smile it’s the cutest thing my eyes have ever seen”
+            </p>
+          </div>
+
+          <div class="mt-5 flex flex-wrap items-center justify-center gap-3">
+            <button type="button" onclick="pullRandomReason()" class="kawaii-btn px-6 py-3 rounded-full bg-gradient-to-r from-[#FF758F] to-[#FF8FA3] text-white font-fredoka font-bold text-base shadow-md flex items-center gap-2">
+              <span>🐾</span>
+              <span>Pick a Random Love Note</span>
+            </button>
+
+            <button type="button" onclick="toggleAllReasonsView()" id="toggleGridBtn" class="kawaii-btn px-5 py-3 rounded-full bg-white text-[#4A373B] font-fredoka font-bold text-sm sm:text-base border-2 border-[#FFD6E0] hover:bg-rose-50">
+              Hide All Love Notes 🐾
+            </button>
+          </div>
+        </div>
+
+        <!-- Search & Unnumbered Grid -->
+        <div id="allReasonsContainer" class="space-y-4">
+          <div class="flex flex-col sm:flex-row items-center justify-between gap-3 bg-[#FFF9F5] p-3 rounded-2xl border border-[#FFD6E0]">
+            <div class="relative w-full sm:w-80">
+              <input
+                type="text"
+                id="reasonSearchInput"
+                oninput="filterReasons()"
+                placeholder="Search a sweet note (smile, laugh, voice)..."
+                class="w-full pl-9 pr-4 py-2 rounded-full bg-white border-2 border-[#FFD6E0] focus:border-[#FF758F] focus:outline-none text-sm font-bold text-[#4A373B]"
+              />
+              <span class="absolute left-3 top-2.5 text-sm">🔍</span>
+            </div>
+            <span class="text-xs font-extrabold text-[#FF758F]">
+              Tap any card to send a heart burst! 💕
+            </span>
+          </div>
+
+          <div id="reasonsGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3.5 max-h-[560px] overflow-y-auto pr-1 p-1">
+          </div>
+        </div>
+      </div>
+
+      <!-- SECTION C: FOUR "OPEN WHEN..." ENVELOPES -->
+      <div class="kawaii-card rounded-3xl p-6 sm:p-10">
+        <div class="text-center max-w-2xl mx-auto mb-8">
+          <span class="inline-block px-4 py-1 rounded-full bg-[#FFD6E0]/75 text-[#FF758F] font-extrabold text-xs sm:text-sm mb-2">
+            Whenever You Need Me 💌
+          </span>
+          <h2 class="text-2xl sm:text-4xl font-bold text-[#FF758F]">
+            Open When... Envelopes 🐱
+          </h2>
+          <p class="text-sm sm:text-base font-bold text-[#4A373B]/80 mt-1">
+            Tap any envelope whenever your heart needs a little comfort or reminder.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+          <button type="button" onclick="openWhenModal(0)" class="kawaii-btn text-left bg-gradient-to-br from-[#FFF9F5] via-[#FFD6E0]/45 to-[#FFE5D9]/70 border-3 border-[#FFD6E0] hover:border-[#FF758F] rounded-3xl p-6 shadow-sm flex items-center gap-4 group">
+            <div class="w-16 h-16 rounded-2xl bg-white border-2 border-[#FFD6E0] flex items-center justify-center text-3xl shrink-0 shadow-sm group-hover:scale-110 transition">
+              🌧️🐱
+            </div>
+            <div>
+              <span class="text-xs font-extrabold uppercase tracking-wider text-[#FF758F]">Tap to open</span>
+              <h3 class="font-fredoka text-lg sm:text-xl font-bold text-[#4A373B]">
+                When you’re feeling sad
+              </h3>
+            </div>
+          </button>
+
+          <button type="button" onclick="openWhenModal(1)" class="kawaii-btn text-left bg-gradient-to-br from-[#FFF9F5] via-[#FFE5D9]/70 to-[#FFD6E0]/45 border-3 border-[#FFD6E0] hover:border-[#FF758F] rounded-3xl p-6 shadow-sm flex items-center gap-4 group">
+            <div class="w-16 h-16 rounded-2xl bg-white border-2 border-[#FFD6E0] flex items-center justify-center text-3xl shrink-0 shadow-sm group-hover:scale-110 transition">
+              🍵🐱
+            </div>
+            <div>
+              <span class="text-xs font-extrabold uppercase tracking-wider text-[#FF758F]">Tap to open</span>
+              <h3 class="font-fredoka text-lg sm:text-xl font-bold text-[#4A373B]">
+                When you’ve had a stressful day
+              </h3>
+            </div>
+          </button>
+
+          <button type="button" onclick="openWhenModal(2)" class="kawaii-btn text-left bg-gradient-to-br from-[#FFF9F5] via-[#FFD6E0]/55 to-[#FFE5D9]/60 border-3 border-[#FFD6E0] hover:border-[#FF758F] rounded-3xl p-6 shadow-sm flex items-center gap-4 group">
+            <div class="w-16 h-16 rounded-2xl bg-white border-2 border-[#FFD6E0] flex items-center justify-center text-3xl shrink-0 shadow-sm group-hover:scale-110 transition">
+              💭🐱
+            </div>
+            <div>
+              <span class="text-xs font-extrabold uppercase tracking-wider text-[#FF758F]">Tap to open</span>
+              <h3 class="font-fredoka text-lg sm:text-xl font-bold text-[#4A373B]">
+                When you miss me
+              </h3>
+            </div>
+          </button>
+
+          <button type="button" onclick="openWhenModal(3)" class="kawaii-btn text-left bg-gradient-to-br from-[#FFF9F5] via-[#FFE5D9]/65 to-[#FFD6E0]/55 border-3 border-[#FFD6E0] hover:border-[#FF758F] rounded-3xl p-6 shadow-sm flex items-center gap-4 group">
+            <div class="w-16 h-16 rounded-2xl bg-white border-2 border-[#FFD6E0] flex items-center justify-center text-3xl shrink-0 shadow-sm group-hover:scale-110 transition">
+              ✨🐱
+            </div>
+            <div>
+              <span class="text-xs font-extrabold uppercase tracking-wider text-[#FF758F]">Tap to open</span>
+              <h3 class="font-fredoka text-lg sm:text-xl font-bold text-[#4A373B]">
+                When you forget how handsome you are
+              </h3>
+            </div>
+          </button>
+        </div>
+      </div>
+
+    </section>
+  </main>
+
+  <!-- "OPEN WHEN..." MODAL -->
+  <div id="openWhenModal" onclick="closeWhenModal(event)" class="hidden fixed inset-0 z-50 bg-[#4A373B]/45 backdrop-blur-sm flex items-center justify-center p-4">
+    <div onclick="event.stopPropagation()" class="bg-[#FFF9F5] border-4 border-[#FFB3C6] rounded-3xl max-w-lg w-full p-6 sm:p-8 shadow-2xl animate-pop-in relative">
+      <button type="button" onclick="closeWhenModal()" aria-label="Close envelope" class="absolute top-4 right-4 w-9 h-9 rounded-full bg-[#FFD6E0] hover:bg-[#FFB3C6] text-[#4A373B] font-extrabold flex items-center justify-center">
+        ✕
+      </button>
+
+      <div class="text-center mb-4">
+        <div id="modalCatBadge" class="text-4xl mb-2 animate-bounce">🐱💕</div>
+        <h3 id="modalTitle" class="font-fredoka text-2xl sm:text-3xl font-bold text-[#FF758F]"></h3>
+      </div>
+
+      <div class="lined-paper rounded-2xl border-2 border-[#FFD6E0] p-5 sm:p-6 text-[#4A373B] font-bold text-base sm:text-lg leading-8">
+        <p id="modalBody"></p>
+      </div>
+
+      <div class="mt-6 text-center">
+        <button type="button" onclick="closeWhenModal()" class="kawaii-btn px-7 py-2.5 rounded-full bg-gradient-to-r from-[#FF758F] to-[#FF8FA3] text-white font-fredoka font-bold text-base shadow-md">
+          Keep in My Heart 💖
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- FLOATING CORNER KITTY WIDGET -->
+  <div class="fixed bottom-4 right-4 z-40 flex flex-col items-end">
+    <div id="petBubble" class="hidden mb-2 px-3.5 py-1.5 rounded-2xl bg-white border-2 border-[#FFB3C6] shadow-md text-xs font-extrabold text-[#FF758F] whitespace-nowrap animate-pop-in">
+      Purrrr~ Happy Birthday Caiden! 🐾
+    </div>
+    <button type="button" onclick="petCornerKitty(event)" class="kawaii-btn bg-white border-3 border-[#FFB3C6] rounded-full p-2.5 shadow-xl flex items-center gap-2 pr-4 group" title="Pet the birthday kitty!">
+      <span class="text-2xl sm:text-3xl group-hover:scale-125 transition-transform">😻</span>
+      <span class="text-xs font-fredoka font-bold text-[#FF758F]">Pet Me!</span>
+    </button>
+  </div>
+
+  <script>
+    /* =====================================================================
+       1. WEB AUDIO SYNTHESIS (Gentle Meow & Celebration Chime)
+    ===================================================================== */
+    let soundEnabled = true;
+    let audioCtx = null;
+
+    function getAudioCtx() {
+      try {
+        if (!audioCtx) {
+          const AudioContextClass = window.AudioContext || window.webkitAudioContext;
+          if (AudioContextClass) {
+            audioCtx = new AudioContextClass();
+          }
+        }
+        if (audioCtx && audioCtx.state === 'suspended') {
+          audioCtx.resume();
+        }
+      } catch (e) {
+        // Ignore audio context errors on restricted devices
+      }
+      return audioCtx;
+    }
+
+    function toggleSound() {
+      soundEnabled = !soundEnabled;
+      document.getElementById('soundIcon').textContent = soundEnabled ? '🔊' : '🔇';
+      document.getElementById('soundLabel').textContent = soundEnabled ? 'Meow SFX' : 'Muted';
+      if (soundEnabled) {
+        getAudioCtx();
+        playMeow();
+      }
+    }
+
+    function playMeow() {
+      if (!soundEnabled) return;
+      try {
+        const ctx = getAudioCtx();
+        if (!ctx) return;
+        const now = ctx.currentTime;
+        const osc = ctx.createOscillator();
+        const gain = ctx.createGain();
+
+        osc.type = 'triangle';
+        osc.frequency.setValueAtTime(520, now);
+        osc.frequency.exponentialRampToValueAtTime(840, now + 0.14);
+        osc.frequency.exponentialRampToValueAtTime(460, now + 0.36);
+
+        gain.gain.setValueAtTime(0.001, now);
+        gain.gain.linearRampToValueAtTime(0.14, now + 0.06);
+        gain.gain.exponentialRampToValueAtTime(0.001, now + 0.38);
+
+        osc.connect(gain);
+        gain.connect(ctx.destination);
+        osc.start(now);
+        osc.stop(now + 0.4);
+      } catch (e) {}
+    }
+
+    function playCelebrationChime() {
+      if (!soundEnabled) return;
+      try {
+        const ctx = getAudioCtx();
+        if (!ctx) return;
+        const notes = [523.25, 659.25, 783.99, 1046.5];
+        notes.forEach((freq, idx) => {
+          const now = ctx.currentTime + idx * 0.11;
+          const osc = ctx.createOscillator();
+          const gain = ctx.createGain();
+          osc.type = 'sine';
+          osc.frequency.setValueAtTime(freq, now);
+          gain.gain.setValueAtTime(0.001, now);
+          gain.gain.linearRampToValueAtTime(0.14, now + 0.03);
+          gain.gain.exponentialRampToValueAtTime(0.001, now + 0.45);
+          osc.connect(gain);
+          gain.connect(ctx.destination);
+          osc.start(now);
+          osc.stop(now + 0.46);
+        });
+      } catch (e) {}
+    }
+
+    /* =====================================================================
+       2. FLOATING HEARTS & CONFETTI SYSTEM
+    ===================================================================== */
+    function spawnHeartBurst(x, y, count = 6) {
+      const emojis = ['❤️', '💖', '💕', '🐾', '✨', '🌸'];
+      for (let i = 0; i < count; i++) {
+        const el = document.createElement('span');
+        el.className = 'floating-heart-particle text-xl sm:text-2xl';
+        el.textContent = emojis[Math.floor(Math.random() * emojis.length)];
+        const offsetX = (Math.random() - 0.5) * 80;
+        const offsetY = (Math.random() - 0.5) * 40;
+        el.style.left = `${x + offsetX}px`;
+        el.style.top = `${y + offsetY}px`;
+        document.body.appendChild(el);
+        setTimeout(() => el.remove(), 1400);
+      }
+    }
+
+    function petCat(event, message) {
+      getAudioCtx();
+      playMeow();
+      const x = event?.clientX || window.innerWidth / 2;
+      const y = event?.clientY || window.innerHeight / 2;
+      spawnHeartBurst(x, y, 7);
+      if (message) {
+        showPetSpeech(message);
+      }
+    }
+
+    const petMessages = [
+      "Happy Birthday Caiden! 🎂🐾",
+      "Purrrrr~ You're the best! 💖",
+      "Meow! So handsome! ✨",
+      "Sending kitty cuddles! 🐱💕",
+      "Yay Caiden's special day! 🎉"
+    ];
+    let petMsgIdx = 0;
+
+    function petCornerKitty(event) {
+      getAudioCtx();
+      playMeow();
+      spawnHeartBurst(event.clientX - 20, event.clientY - 20, 8);
+      showPetSpeech(petMessages[petMsgIdx % petMessages.length]);
+      petMsgIdx++;
+    }
+
+    let petBubbleTimeout = null;
+    function showPetSpeech(text) {
+      const bubble = document.getElementById('petBubble');
+      bubble.textContent = text;
+      bubble.classList.remove('hidden');
+      clearTimeout(petBubbleTimeout);
+      petBubbleTimeout = setTimeout(() => {
+        bubble.classList.add('hidden');
+      }, 2600);
+    }
+
+    const confettiCanvas = document.getElementById('confettiCanvas');
+    const cCtx = confettiCanvas.getContext('2d');
+    let confettiPieces = [];
+    let confettiAnimId = null;
+
+    function resizeConfettiCanvas() {
+      confettiCanvas.width = window.innerWidth;
+      confettiCanvas.height = window.innerHeight;
+    }
+    window.addEventListener('resize', resizeConfettiCanvas);
+    resizeConfettiCanvas();
+
+    function launchConfetti(amount = 110) {
+      const colors = ['#FF758F', '#FFB3C6', '#FFE066', '#FF8FA3', '#FFD6E0', '#FFC9C9'];
+      for (let i = 0; i < amount; i++) {
+        confettiPieces.push({
+          x: Math.random() * confettiCanvas.width,
+          y: -20 - Math.random() * 140,
+          r: 5 + Math.random() * 6,
+          color: colors[Math.floor(Math.random() * colors.length)],
+          tilt: Math.floor(Math.random() * 10) - 10,
+          tiltAngle: 0,
+          tiltAngleInc: 0.05 + Math.random() * 0.07,
+          vy: 2.5 + Math.random() * 3.5
+        });
+      }
+      if (!confettiAnimId) {
+        animateConfetti();
+      }
+    }
+
+    function animateConfetti() {
+      cCtx.clearRect(0, 0, confettiCanvas.width, confettiCanvas.height);
+      confettiPieces.forEach((p) => {
+        p.tiltAngle += p.tiltAngleInc;
+        p.y += p.vy;
+        p.x += Math.sin(p.tiltAngle) * 1.5;
+        p.tilt = Math.sin(p.tiltAngle) * 12;
+
+        cCtx.beginPath();
+        cCtx.lineWidth = p.r;
+        cCtx.strokeStyle = p.color;
+        cCtx.moveTo(p.x + p.tilt + p.r / 2, p.y);
+        cCtx.lineTo(p.x + p.tilt, p.y + p.tilt + p.r / 2);
+        cCtx.stroke();
+      });
+
+      confettiPieces = confettiPieces.filter((p) => p.y < confettiCanvas.height + 30);
+      if (confettiPieces.length > 0) {
+        confettiAnimId = requestAnimationFrame(animateConfetti);
+      } else {
+        confettiAnimId = null;
+      }
+    }
+
+    /* =====================================================================
+       3. STAGE TRANSITIONS
+    ===================================================================== */
+    let currentStage = 1;
+
+    function goToStage(stageNum) {
+      getAudioCtx();
+      currentStage = stageNum;
+      document.querySelectorAll('.stage-section').forEach((sec) => sec.classList.add('hidden'));
+      const activeSec = document.getElementById(`stage-${stageNum}`);
+      if (activeSec) {
+        activeSec.classList.remove('hidden');
+      }
+
+      if (stageNum === 2) {
+        playMeow();
+      }
+      if (stageNum === 3) {
+        requestAnimationFrame(() => {
+          setTimeout(initScratchCard, 50);
+        });
+      }
+      if (stageNum === 4) {
+        launchConfetti(75);
+      }
+
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    /* =====================================================================
+       4. STAGE 1: CANDLE BLOWING (MIC + TAP/HOLD)
+    ===================================================================== */
+    let blowProgress = 0;
+    let candleBlownOut = false;
+    let manualBlowInterval = null;
+    let decayInterval = null;
+    let micStream = null;
+    let micCheckRaf = null;
+
+    function updateBlowUI() {
+      const clamped = Math.min(100, Math.max(0, Math.round(blowProgress)));
+      document.getElementById('blowProgressBar').style.width = `${clamped}%`;
+      document.getElementById('blowPercentText').textContent = `${clamped}%`;
+
+      const flame = document.getElementById('candleFlame');
+      if (flame && !candleBlownOut) {
+        const scale = Math.max(0.45, 1 - clamped / 160);
+        flame.style.transform = `translateX(-50%) scale(${scale}) rotate(${clamped * 0.22}deg)`;
+      }
+
+      if (clamped >= 100 && !candleBlownOut) {
+        extinguishCandle();
+      }
+    }
+
+    function startManualBlow(e) {
+      if (e && e.cancelable) e.preventDefault();
+      if (candleBlownOut) return;
+      getAudioCtx();
+      clearInterval(decayInterval);
+      clearInterval(manualBlowInterval);
+      manualBlowInterval = setInterval(() => {
+        blowProgress += 6;
+        updateBlowUI();
+      }, 60);
+    }
+
+    function stopManualBlow() {
+      clearInterval(manualBlowInterval);
+      manualBlowInterval = null;
+      if (!candleBlownOut && blowProgress > 0 && blowProgress < 100) {
+        clearInterval(decayInterval);
+        decayInterval = setInterval(() => {
+          if (candleBlownOut || manualBlowInterval) {
+            clearInterval(decayInterval);
+            return;
+          }
+          blowProgress = Math.max(0, blowProgress - 3);
+          updateBlowUI();
+          if (blowProgress === 0) clearInterval(decayInterval);
+        }, 80);
+      }
+    }
+
+    async function enableMicBlowing() {
+      if (candleBlownOut) return;
+      getAudioCtx();
+      const statusEl = document.getElementById('micStatusMsg');
+      const btnLabel = document.getElementById('micBtnLabel');
+      try {
+        if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) {
+          throw new Error('MediaDevices unavailable');
+        }
+        statusEl.textContent = 'Requesting mic access... blow gently toward your mic! 💨';
+        micStream = await navigator.mediaDevices.getUserMedia({ audio: true });
+        const ctx = getAudioCtx();
+        const source = ctx.createMediaStreamSource(micStream);
+        const analyser = ctx.createAnalyser();
+        analyser.fftSize = 256;
+        source.connect(analyser);
+
+        btnLabel.textContent = 'Mic Listening... Blow! 💨';
+        statusEl.textContent = 'Blow into your microphone now! (Or tap & hold the candle)';
+
+        const dataArray = new Uint8Array(analyser.frequencyBinCount);
+        function detectBlow() {
+          if (candleBlownOut) return;
+          analyser.getByteFrequencyData(dataArray);
+          let sum = 0;
+          for (let i = 0; i < dataArray.length; i++) {
+            sum += dataArray[i];
+          }
+          const avg = sum / dataArray.length;
+          if (avg > 36) {
+            blowProgress += (avg - 30) * 0.35;
+            updateBlowUI();
+          }
+          micCheckRaf = requestAnimationFrame(detectBlow);
+        }
+        detectBlow();
+      } catch (err) {
+        statusEl.textContent = 'Mic unavailable — tap & hold the candle or "Blow the Candle" button 💕';
+      }
+    }
+
+    function extinguishCandle() {
+      candleBlownOut = true;
+      clearInterval(manualBlowInterval);
+      clearInterval(decayInterval);
+      if (micCheckRaf) cancelAnimationFrame(micCheckRaf);
+      if (micStream) {
+        micStream.getTracks().forEach((t) => t.stop());
+        micStream = null;
+      }
+
+      document.getElementById('candleFlame').classList.add('hidden');
+      document.getElementById('smokeContainer').classList.remove('hidden');
+      document.getElementById('candleControls').classList.add('hidden');
+      document.getElementById('blowMeterWrapper').classList.add('hidden');
+      document.getElementById('micStatusMsg').classList.add('hidden');
+      document.getElementById('candleInstruction').textContent = 'You blew out the candle! Happy Birthday Caiden!! 🎉';
+      document.getElementById('candleSuccessArea').classList.remove('hidden');
+
+      playCelebrationChime();
+      spawnHeartBurst(window.innerWidth / 2, window.innerHeight / 2.2, 12);
+      launchConfetti(140);
+    }
+
+    /* =====================================================================
+       5. STAGE 2: SEQUENTIAL TEASER DIALOGUE
+    ===================================================================== */
+    let dialogueStep = 1;
+
+    function advanceDialogue() {
+      getAudioCtx();
+      playMeow();
+      spawnHeartBurst(window.innerWidth / 2, window.innerHeight / 2, 6);
+
+      if (dialogueStep < 3) {
+        dialogueStep++;
+        for (let i = 1; i <= 3; i++) {
+          document.getElementById(`dialogueCat-${i}`).classList.toggle('hidden', i !== dialogueStep);
+          document.getElementById(`dialogueText-${i}`).classList.toggle('hidden', i !== dialogueStep);
+        }
+
+        if (dialogueStep === 3) {
+          document.getElementById('dialogueNextBtn').textContent = "Yes! I'm Ready 🐾";
+        }
+      } else {
+        goToStage(3);
+      }
+    }
+
+    /* =====================================================================
+       6. STAGE 3: SCRATCH-OFF PAW NOTE CANVAS
+    ===================================================================== */
+    let scratchListenersAttached = false;
+    let scratchCompleted = false;
+    let scratchStarted = false;
+
+    function paintScratchFoil(canvas, cssWidth, cssHeight) {
+      const ctx = canvas.getContext('2d');
+      ctx.globalCompositeOperation = 'source-over';
+
+      const grad = ctx.createLinearGradient(0, 0, cssWidth, cssHeight);
+      grad.addColorStop(0, '#FFB3C6');
+      grad.addColorStop(0.5, '#FFD6E0');
+      grad.addColorStop(1, '#FFE5D9');
+      ctx.fillStyle = grad;
+      ctx.fillRect(0, 0, cssWidth, cssHeight);
+
+      ctx.fillStyle = 'rgba(255, 255, 255, 0.45)';
+      for (let i = 0; i < 20; i++) {
+        const rx = (i * 73) % cssWidth;
+        const ry = (i * 59) % cssHeight;
+        ctx.beginPath();
+        ctx.arc(rx, ry, 10, 0, Math.PI * 2);
+        ctx.fill();
+      }
+
+      ctx.fillStyle = '#4A373B';
+      ctx.font = 'bold 21px Fredoka, sans-serif';
+      ctx.textAlign = 'center';
+      ctx.fillText('🐾 Scratch Here, Caiden! 🐾', cssWidth / 2, cssHeight / 2 - 6);
+      ctx.font = '700 14px Nunito, sans-serif';
+      ctx.fillText('Scratch here with your finger or mouse!', cssWidth / 2, cssHeight / 2 + 22);
+    }
+
+    function initScratchCard() {
+      const canvas = document.getElementById('scratchCanvas');
+      const wrapper = document.getElementById('scratchWrapper');
+      if (!canvas || !wrapper || scratchCompleted) return;
+
+      const rect = wrapper.getBoundingClientRect();
+      const cssWidth = Math.max(260, Math.round(rect.width));
+      const cssHeight = Math.max(300, Math.round(rect.height));
+      const dpr = Math.min(window.devicePixelRatio || 1, 2);
+
+      canvas.width = cssWidth * dpr;
+      canvas.height = cssHeight * dpr;
+      const ctx = canvas.getContext('2d');
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+      paintScratchFoil(canvas, cssWidth, cssHeight);
+
+      if (scratchListenersAttached) return;
+      scratchListenersAttached = true;
+
+      let isDrawing = false;
+
+      function getPos(e) {
+        const bounds = canvas.getBoundingClientRect();
+        const clientX = e.touches && e.touches.length ? e.touches[0].clientX : e.clientX;
+        const clientY = e.touches && e.touches.length ? e.touches[0].clientY : e.clientY;
+        return {
+          x: clientX - bounds.left,
+          y: clientY - bounds.top
+        };
+      }
+
+      function scratchAt(pos) {
+        if (!scratchStarted) {
+          scratchStarted = true;
+          document.getElementById('revealScratchBtn').classList.remove('hidden');
+        }
+        const activeCtx = canvas.getContext('2d');
+        activeCtx.globalCompositeOperation = 'destination-out';
+        activeCtx.beginPath();
+        activeCtx.arc(pos.x, pos.y, 26, 0, Math.PI * 2);
+        activeCtx.fill();
+      }
+
+      function checkScratchPercentage() {
+        if (scratchCompleted) return;
+        const activeCtx = canvas.getContext('2d');
+        const imgData = activeCtx.getImageData(0, 0, canvas.width, canvas.height).data;
+        let transparentPixels = 0;
+        const totalSampled = imgData.length / 16;
+        for (let i = 3; i < imgData.length; i += 16) {
+          if (imgData[i] < 128) transparentPixels++;
+        }
+        const pct = Math.min(100, Math.round((transparentPixels / totalSampled) * 100));
+
+        if (pct >= 42) {
+          completeScratchCard();
+        }
+      }
+
+      canvas.addEventListener('mousedown', (e) => {
+        getAudioCtx();
+        isDrawing = true;
+        scratchAt(getPos(e));
+      });
+      canvas.addEventListener('mousemove', (e) => {
+        if (!isDrawing) return;
+        scratchAt(getPos(e));
+      });
+      window.addEventListener('mouseup', () => {
+        if (isDrawing) {
+          isDrawing = false;
+          checkScratchPercentage();
+        }
+      });
+
+      canvas.addEventListener('touchstart', (e) => {
+        e.preventDefault();
+        getAudioCtx();
+        isDrawing = true;
+        scratchAt(getPos(e));
+      }, { passive: false });
+      canvas.addEventListener('touchmove', (e) => {
+        e.preventDefault();
+        if (!isDrawing) return;
+        scratchAt(getPos(e));
+      }, { passive: false });
+      canvas.addEventListener('touchend', (e) => {
+        e.preventDefault();
+        if (isDrawing) {
+          isDrawing = false;
+          checkScratchPercentage();
+        }
+      }, { passive: false });
+    }
+
+    window.addEventListener('resize', () => {
+      if (currentStage === 3 && !scratchCompleted && !scratchStarted) {
+        initScratchCard();
+      }
+    });
+
+    function completeScratchCard() {
+      if (scratchCompleted) return;
+      scratchCompleted = true;
+      const canvas = document.getElementById('scratchCanvas');
+      canvas.style.transition = 'opacity 0.5s ease';
+      canvas.style.opacity = '0';
+      setTimeout(() => canvas.classList.add('hidden'), 500);
+
+      document.getElementById('revealScratchBtn').classList.add('hidden');
+      document.getElementById('toGift2Btn').classList.remove('hidden');
+
+      playCelebrationChime();
+      launchConfetti(90);
+    }
+
+    /* =====================================================================
+       7. STAGE 4: MAJOR LETTER TOGGLE
+    ===================================================================== */
+    function openMajorLetter() {
+      getAudioCtx();
+      playCelebrationChime();
+      launchConfetti(75);
+      document.getElementById('majorEnvelopeClosed').classList.add('hidden');
+      document.getElementById('majorEnvelopeOpened').classList.remove('hidden');
+    }
+
+    function closeMajorLetter() {
+      document.getElementById('majorEnvelopeOpened').classList.add('hidden');
+      document.getElementById('majorEnvelopeClosed').classList.remove('hidden');
+    }
+
+    /* =====================================================================
+       8. STAGE 4: UNNUMBERED LOVE NOTES (STRICTLY ZERO NUMBERS)
+    ===================================================================== */
+    const reasonsILoveYou = [
+      "I love your smile it’s the cutest thing my eyes have ever seen",
+      "I love how your whole face lights up when you laugh",
+      "I love being in your presence even quiet moments with you feel warm",
+      "I love every single effort you put in, no matter how small",
+      "I love your eyes they hold so much gentleness in them",
+      "I love the way your eyes crinkle whenever you smile",
+      "I love your looks, not just because you’re handsome, but because it’s you",
+      "I love your skin every little detail makes you uniquely you",
+      "I love the time we share, even the short, simple ones",
+      "I love how you listen whenever I talk",
+      "I love how you try to make me laugh",
+      "I love your silly little jokes",
+      "I love how you care without even trying to show it",
+      "I love the way you say my name",
+      "I love the way you get shy sometimes",
+      "I love how hardworking you are",
+      "I love how you still try even when things are tough",
+      "I love how your voice sounds",
+      "I love when you send me random little messages",
+      "I love how you remember small things I tell you",
+      "I love how genuine you are",
+      "I love that your hugs",
+      "I love how you get excited over little things",
+      "I love the way you think",
+      "I love your dreams and how you chase them",
+      "I love your quiet side",
+      "I love your goofy side",
+      "I love how comfortable I feel around you",
+      "I love how you make even boring days feel a little brighter",
+      "I love every time you check up on me",
+      "I love how you apologize when you make a mistake",
+      "I love how you try to understand me",
+      "I love how your smile can instantly make my bad day better",
+      "I love how you take time for me",
+      "I love how you care about my happiness",
+      "I love how you make me feel seen",
+      "I love how you make me feel safe",
+      "I love the little things you do without noticing",
+      "I love your energy",
+      "I love your calmness",
+      "I love ur hotdog haha you know",
+      "I love your kisses your lips",
+      "I love every memory we’ve made so far",
+      "I love spending time with you",
+      "I love how you make me want to be a better person",
+      "I love how you inspire me",
+      "I love how you take care of yourself",
+      "I love when you tell me about your day",
+      "I love when you share your problems with me",
+      "I love how you trust me",
+      "I love your uniqueness",
+      "I love how sweet you can be",
+      "I love how your smile stays in my head all day",
+      "I love how I catch myself thinking about you out of nowhere",
+      "I love how I get happy whenever I see your name pop up",
+      "I love how I look forward to talking to you every day",
+      "I love how you make me feel special",
+      "I love u",
+      "I love how you respect me",
+      "I love how you value me",
+      "I love the way you breathe when you’re relaxed",
+      "I love the way you sit quietly",
+      "I love the way you react to funny things",
+      "I love the way you get excited",
+      "I love how humble you are",
+      "I love how you don’t brag",
+      "I love how you appreciate people",
+      "I love how you notice small things",
+      "I love how you try your best even when you’re tired",
+      "I love how you still make time to say hi",
+      "I love how you make simple conversations",
+      "I love how I can be myself around you",
+      "I love how you accept me for who I am",
+      "I love how my heart beats a little faster when I think of you",
+      "I love how I smile to myself thinking about your smile",
+      "I love how I want to cheer you on in everything you do",
+      "I love how I want to be there for you on your hardest days",
+      "I love how I want to celebrate all your wins with you",
+      "I love how important you’ve become to me",
+      "I love how my love for you keeps growing every single day",
+      "I love how you matter so much to me",
+      "I love how I hope for all your dreams to come true",
+      "I love how I want you to know how handsome you really are",
+      "I love how I want you to know how amazing you are",
+      "I love how I want you to never forget your worth",
+      "I love how I get butterflies thinking about meeting you someday",
+      "I love how I imagine more moments with you in the future",
+      "I love how I hold our conversations close to my heart",
+      "I love how I replay your laugh in my mind",
+      "I love how I cherish every second we get to talk",
+      "I love how you make my heart full",
+      "I love how you changed the way I see simple days",
+      "I love how I thank the universe for letting me know you",
+      "I love how I hope I can make you feel as loved as you make me feel",
+      "I love how I want to keep supporting you always",
+      "I love how even when we’re apart, you’re still with me in my thoughts",
+      "I love every single part of you — the good and the imperfect ones",
+      "I love you, Caiden, simply because you are you.",
+      "i love your smell",
+      "i love your hair"
+    ];
+
+    const cutePawIcons = ['🐾', '💖', '🐱', '🌸', '💕', '✨', '😻'];
+    const cardPastels = [
+      'bg-[#FFF9F5] border-[#FFD6E0]',
+      'bg-[#FFD6E0]/35 border-[#FFB3C6]',
+      'bg-[#FFE5D9]/55 border-[#FFD6E0]',
+      'bg-white border-[#FFD6E0]'
+    ];
+
+    function renderReasonsGrid(list) {
+      const grid = document.getElementById('reasonsGrid');
+      grid.innerHTML = '';
+
+      if (list.length === 0) {
+        grid.innerHTML = `
+          <div class="col-span-full text-center py-8 text-[#4A373B]/75 font-bold">
+            No matching note found — try another cute word! 🐾
+          </div>
+        `;
+        return;
+      }
+
+      list.forEach((reasonText, idx) => {
+        const icon = cutePawIcons[idx % cutePawIcons.length];
+        const pastel = cardPastels[idx % cardPastels.length];
+        const card = document.createElement('div');
+        card.className = `kawaii-btn cursor-pointer ${pastel} border-2 rounded-2xl p-4 shadow-sm flex items-start gap-2.5 select-none`;
+        card.onclick = (e) => {
+          getAudioCtx();
+          playMeow();
+          spawnHeartBurst(e.clientX, e.clientY, 5);
+        };
+
+        card.innerHTML = `
+          <span class="text-lg shrink-0 mt-0.5">${icon}</span>
+          <p class="text-sm sm:text-base font-bold text-[#4A373B] leading-snug"></p>
+        `;
+        card.querySelector('p').textContent = reasonText;
+        grid.appendChild(card);
+      });
+    }
+
+    function filterReasons() {
+      const q = document.getElementById('reasonSearchInput').value.trim().toLowerCase();
+      if (!q) {
+        renderReasonsGrid(reasonsILoveYou);
+        return;
+      }
+      const filtered = reasonsILoveYou.filter((r) => r.toLowerCase().includes(q));
+      renderReasonsGrid(filtered);
+    }
+
+    let lastSpotlightIdx = 0;
+    function pullRandomReason() {
+      getAudioCtx();
+      playMeow();
+      let nextIdx = Math.floor(Math.random() * reasonsILoveYou.length);
+      if (nextIdx === lastSpotlightIdx && reasonsILoveYou.length > 1) {
+        nextIdx = (nextIdx + 1) % reasonsILoveYou.length;
+      }
+      lastSpotlightIdx = nextIdx;
+
+      const box = document.getElementById('spotlightReasonBox');
+      const textEl = document.getElementById('spotlightReasonText');
+      const jarCat = document.getElementById('jarCatEmoji');
+
+      jarCat.textContent = cutePawIcons[nextIdx % cutePawIcons.length];
+      box.classList.remove('animate-pop-in');
+      void box.offsetWidth;
+      box.classList.add('animate-pop-in');
+      textEl.textContent = `“${reasonsILoveYou[nextIdx]}”`;
+
+      const rect = box.getBoundingClientRect();
+      spawnHeartBurst(rect.left + rect.width / 2, rect.top + rect.height / 2, 7);
+    }
+
+    let allReasonsVisible = true;
+    function toggleAllReasonsView() {
+      allReasonsVisible = !allReasonsVisible;
+      const container = document.getElementById('allReasonsContainer');
+      const btn = document.getElementById('toggleGridBtn');
+      container.classList.toggle('hidden', !allReasonsVisible);
+      btn.textContent = allReasonsVisible ? 'Hide All Love Notes 🐾' : 'Show All Love Notes ✨';
+    }
+
+    /* =====================================================================
+       9. STAGE 4: "OPEN WHEN..." ENVELOPES
+    ===================================================================== */
+    const openWhenLetters = [
+      {
+        badge: '🌧️🐱💕',
+        title: 'When you’re feeling sad:',
+        body: 'Hey you, it’s okay not to be okay sometimes. You don’t have to force yourself to be strong all the time. I’m right here, even if we’re far apart. You don’t have to carry everything alone. I care about you, and I’ll listen to every single thing you want to say. Take a deep breath this hard feeling won’t last forever.'
+      },
+      {
+        badge: '🍵🐱✨',
+        title: 'When you’ve had a stressful day:',
+        body: 'Slow down, my boy. You’ve tried your best today, and that is already more than enough. Don’t push yourself too hard. Rest, breathe, and give yourself a break. You don’t have to fix everything in one day. I’m so proud of you for getting through it.'
+      },
+      {
+        badge: '💭🐱💖',
+        title: 'When you miss me:',
+        body: 'I miss you too, more than you know. Even when we’re not talking, you’re always on my mind. Every little thing reminds me of you, and I smile to myself. Our moments, our laughs I hold all of them close. Distance can’t change how much I think about you.'
+      },
+      {
+        badge: '✨😻👑',
+        title: 'When you forget how handsome you are:',
+        body: 'Caiden, listen to me. You are so handsome and it’s not just your face. It’s the way you laugh, the way you care, your kind heart, and your little silly moments that make you so beautiful. Don’t ever doubt that. You take my breath away, always.'
+      }
+    ];
+
+    function openWhenModal(index) {
+      const item = openWhenLetters[index];
+      if (!item) return;
+      getAudioCtx();
+      playMeow();
+      document.getElementById('modalCatBadge').textContent = item.badge;
+      document.getElementById('modalTitle').textContent = item.title;
+      document.getElementById('modalBody').textContent = item.body;
+      document.getElementById('openWhenModal').classList.remove('hidden');
+      spawnHeartBurst(window.innerWidth / 2, window.innerHeight / 2, 8);
+    }
+
+    function closeWhenModal(e) {
+      if (e && e.target !== document.getElementById('openWhenModal')) return;
+      document.getElementById('openWhenModal').classList.add('hidden');
+    }
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        document.getElementById('openWhenModal').classList.add('hidden');
+      }
+    });
+
+    /* =====================================================================
+       10. INITIALIZATION
+    ===================================================================== */
+    window.addEventListener('DOMContentLoaded', () => {
+      renderReasonsGrid(reasonsILoveYou);
+    });
+  </script>
+</body>
+</html>
